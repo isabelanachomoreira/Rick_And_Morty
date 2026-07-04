@@ -1,1 +1,10 @@
 @import url("./global.css");
+
+header{
+   display: flex; /* Para o grupo ficar ao lado de outro*/
+   justify-content: flex-end;
+   align-items: center;
+   padding: 23px; 
+   background-color: var(--color-primary);
+
+}

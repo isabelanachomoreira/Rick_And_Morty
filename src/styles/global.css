@@ -20,7 +20,7 @@ box-sizing: border-box; /*respeitar largura e altura*/
 /*---------Font Size------*/
     --font-size-h1: 40px;
     --font-size-h2: 40px;
-    --font-size-h3: 20px;
+    --font-size-h3: 40px;
     --font--size-body: 20px;
     --font-size-caption: 20px;
     --font-size-button: 20px;
@@ -28,7 +28,7 @@ box-sizing: border-box; /*respeitar largura e altura*/
 /*------Font Weight------*/
     --font-weight-h1: 700;
     --font-weight-h2: 700;
-    --font-weight-h3: 400;
+    --font-weight-h3: 700;
     --font-weight-caption: 400;
     --font-weight-body: 400;
     --font-weight-button:700;
