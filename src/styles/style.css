@@ -1,10 +1,192 @@
 @import url("./global.css");
 
+
+/*------Header------*/
+
+
 header{
-   display: flex; /* Para o grupo ficar ao lado de outro*/
-   justify-content: flex-end;
-   align-items: center;
-   padding: 23px; 
-   background-color: var(--color-primary);
+  display: flex; /* Para o grupo ficar ao lado de outro*/
+  justify-content: flex-end;
+  align-items: center;
+  padding: 7px 35px;
+  background-color: var(--color-primary);
 
 }
+
+header nav a{
+   display: flex;
+   align-items: center;
+   gap: 15px;
+   font-family: var(--font-family-primary);
+   color: var(--color-black);
+   font-size: var(--font-size-body);
+   font-weight: var(--font-weight-button);
+   text-decoration: none;
+}
+
+
+/*-------- Main-------*/
+
+
+.main-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-black);
+  gap: 191px;
+  padding: 88px;
+}
+
+
+.main-content{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 25px;
+  width: 587px;
+  height: 413px;
+}
+
+
+.main-content h1{
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-h1);
+  font-weight: var(font-weight-h1);
+  color: var(--color-white);
+}
+
+
+.main-content h1 span{
+  color: var(--color-primary);
+}
+
+
+.main-content p{
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-body);
+  color: var(--color-white);
+}
+
+
+.main-btn {
+  display: flex;
+  gap: 20px;
+}
+
+
+.btn-primary, .btn-secondary {
+  padding:15px 20px;
+  border-radius: 10px;
+  font-weight: var(--font-weight-button);
+  text-decoration: none;
+  font-family: var(--font-family-primary);
+}
+
+
+.btn-primary{
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-family-primary);
+  transition: 0.3s;
+}
+
+
+.btn-secondary{
+  background-color: var(--color-black);
+  color: var(--color-primary);
+  font-family: var(--font-family-primary);
+  border: 1px solid var(--color-primary);
+  transition: 0.3s;  
+}
+
+
+/*. ------Section Characters-------*/
+
+.section-personagens{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   padding: 60px;
+   background-color: var(--color-black-2);
+}
+
+.section-personagens h2{
+   font-size: var(--font-size-h2);
+   font-family: var(--font-family-primary);
+   font-weight: var(--font-weight-h2);
+   color: var(--color-white);
+}
+
+.section-personagens span{
+   color: var(--color-primary);
+}
+
+.container-personagens{
+   display: grid;
+   grid-template-columns: repeat(4, minmax(250px, 1fr));
+   justify-content: center;
+   background-color: var(--color-black-2);
+   gap: 35px;
+}
+
+.card{
+   display: flex;
+   flex-direction: column;
+   gap: 11px;
+   padding: 30px 20px;
+   border-radius: 20px;
+   background-color: var(--color-black);
+}
+
+.card h3{
+   text-align: center;
+   font-family: var(--font-family-primary);
+   font-size: var(--font-size-body);
+   font-weight: var(--font-weight-h3);
+   color: var(--color-white);
+}
+
+.details-container {
+   display: flex;
+   flex-direction: column;
+   align-items: start;
+   gap: 20px;
+   color: var(--color-white);
+}
+
+.details-personagens{
+   display: flex;
+   align-items: center;
+   gap: 10px;
+}
+
+.details-personagens span{
+   color: var(--color-white);
+   font-family: var(--font-family-primary);
+}
+
+
+/*-----Footer------*/
+
+footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  background-color: var(--color-black);
+}
+
+.footer-information h3{
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-button);
+  color: var(--color-white);
+}
+
+.footer-information span{
+  color: var(--color-primary);
+}
+
+
